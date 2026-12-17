@@ -38,4 +38,19 @@
 <aside><h2>Will I get a photo after each visit?</h2><p>One homeowner describes receiving an emailed photo. None of the three dock adjustment companies promises a dated photo on the pages we checked. Ask for that detail in writing if you manage your dock from out of town.</p><a href="norris-lake/dock-care/#providers">Read the provider notes →</a></aside>
 </main>
 <footer><small>TN Service Guide by Knox Site Factory</small><a href="norris-lake/dock-care/">Norris Lake dock care</a></footer>
-</body></html>
+<script>
+(() => {
+  if (navigator.doNotTrack === '1' || navigator.globalPrivacyControl) return
+  const target = new URL('https://tnserviceguide.goatcounter.com/count')
+  target.searchParams.set('p', '/')
+  target.searchParams.set('rnd', Math.random())
+  if (document.referrer) {
+    const source = new URL(document.referrer)
+    if (['http:', 'https:'].includes(source.protocol) && source.hostname !== location.hostname)
+      target.searchParams.set('r', source.protocol + '//' + source.hostname + '/')
+  }
+  const pixel = new Image()
+  pixel.referrerPolicy = 'no-referrer'
+  pixel.src = target.href
+})()
+</script></body></html>

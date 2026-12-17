@@ -62,4 +62,19 @@ function compare() {
 }
 months.oninput = visits.oninput = compare
 compare()
+</script><script>
+(() => {
+  if (navigator.doNotTrack === '1' || navigator.globalPrivacyControl) return
+  const target = new URL('https://tnserviceguide.goatcounter.com/count')
+  target.searchParams.set('p', '/norris-lake/dock-adjustment-cost/')
+  target.searchParams.set('rnd', Math.random())
+  if (document.referrer) {
+    const source = new URL(document.referrer)
+    if (['http:', 'https:'].includes(source.protocol) && source.hostname !== location.hostname)
+      target.searchParams.set('r', source.protocol + '//' + source.hostname + '/')
+  }
+  const pixel = new Image()
+  pixel.referrerPolicy = 'no-referrer'
+  pixel.src = target.href
+})()
 </script></body></html>

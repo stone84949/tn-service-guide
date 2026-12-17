@@ -29,4 +29,19 @@
 <p><small>Checked December 15, 2026 against published sources. Confirm access, rates and availability before traveling. No paid placement.</small></p>
 </main>
 <footer><small>TN Service Guide by Knox Site Factory</small><a href="../">All lakes →</a></footer>
-</body></html>
+<script>
+(() => {
+  if (navigator.doNotTrack === '1' || navigator.globalPrivacyControl) return
+  const target = new URL('https://tnserviceguide.goatcounter.com/count')
+  target.searchParams.set('p', '/douglas-lake/')
+  target.searchParams.set('rnd', Math.random())
+  if (document.referrer) {
+    const source = new URL(document.referrer)
+    if (['http:', 'https:'].includes(source.protocol) && source.hostname !== location.hostname)
+      target.searchParams.set('r', source.protocol + '//' + source.hostname + '/')
+  }
+  const pixel = new Image()
+  pixel.referrerPolicy = 'no-referrer'
+  pixel.src = target.href
+})()
+</script></body></html>

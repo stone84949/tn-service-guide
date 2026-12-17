@@ -29,7 +29,22 @@
 <a href="mailto:hello@knoxsitefactory.com?subject=TN%20Guide%20-%20Providers">Request a listing review ↗</a></article>
 <article><h2>Corrections and privacy</h2>
 <p>For a correction, send the listing name and a public source to <a href="mailto:hello@knoxsitefactory.com?subject=Directory%20correction">hello@knoxsitefactory.com</a>. Leave out gate codes, addresses and other private details.</p>
-<p>Filters run on your device. The guide uses no analytics cookies or lead forms. Provider links open other websites with their own policies.</p></article>
+<p>GoatCounter counts page views and referring sites when available. We send the page path and referring hostname without search terms or form entries. Filters run on your device. The guide uses no analytics cookies or lead forms. Provider links open other websites with their own policies.</p></article>
 <a href="../norris-lake/dock-care/">Compare Norris Lake providers →</a></main>
 <footer><small>TN Service Guide by Knox Site Factory</small><a href="../norris-lake/dock-care/">Norris Lake dock care</a></footer>
-</body></html>
+<script>
+(() => {
+  if (navigator.doNotTrack === '1' || navigator.globalPrivacyControl) return
+  const target = new URL('https://tnserviceguide.goatcounter.com/count')
+  target.searchParams.set('p', '/about/')
+  target.searchParams.set('rnd', Math.random())
+  if (document.referrer) {
+    const source = new URL(document.referrer)
+    if (['http:', 'https:'].includes(source.protocol) && source.hostname !== location.hostname)
+      target.searchParams.set('r', source.protocol + '//' + source.hostname + '/')
+  }
+  const pixel = new Image()
+  pixel.referrerPolicy = 'no-referrer'
+  pixel.src = target.href
+})()
+</script></body></html>
